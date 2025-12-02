@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.env
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Temporary files
+/tmp/
+*.tmp
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Customer/Example YAML files - DO NOT COMMIT
+*.yaml
+*.yml
+dim_ic_transaction_type/
+
